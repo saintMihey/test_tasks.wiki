@@ -1,3 +1,8 @@
+<details>
+    <summary>Результат</summary>
+&#10060 Спустя 3 недели обратной связи не было. Вакансия в архиве.
+</details>
+
 # Контекст
 
 Еcть сервис с досками [sboard.online](https://sboard.online/) (аналог miro, excalidraw, whimsical). <br>
